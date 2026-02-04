@@ -7,3 +7,4 @@
 [[Bulk Rename and Recursion]]  
 [[Process Management]]  
 [[Service Inventory and Export]]  
+[[Functions, Parameters, and Output]]  

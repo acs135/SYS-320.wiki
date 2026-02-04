@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Functions, Parameters, and Output.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,7 +76,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Functions, Parameters, and Output"
+              "title": "Home"
             }
           },
           {
@@ -429,9 +429,9 @@
   },
   "active": "4e7952ad30615797",
   "lastOpenFiles": [
+    "Functions, Parameters, and Output.md",
     "Service Inventory and Export.md",
     "Output and Formatting.md",
-    "Functions, Parameters, and Output.md",
     "Home.md",
     "Filtering and Operators.md",
     "Objects and the Pipeline.md",
