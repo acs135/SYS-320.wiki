@@ -48,6 +48,30 @@
             }
           },
           {
+            "id": "54ba4085fb58123a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Patterns, Pitfalls, and Refactors.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Patterns, Pitfalls, and Refactors"
+            }
+          },
+          {
             "id": "ca22438a0ea11bb8",
             "type": "leaf",
             "state": {
@@ -192,7 +216,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -383,15 +407,16 @@
       "graph:Open graph view": false
     }
   },
-  "active": "3b1cc04fe7e605ac",
+  "active": "54ba4085fb58123a",
   "lastOpenFiles": [
-    "LoginLogoff and StartupShutdown Extraction.md",
-    "Functions, Parameters, and Output.md",
     "Home.md",
-    "Filtering and Operators.md",
-    "Event Logs, Querying, and Interpreting Entries.md",
+    "Patterns, Pitfalls, and Refactors.md",
     "SIDs and Account Translation.md",
     "Objects and the Pipeline.md",
+    "LoginLogoff and StartupShutdown Extraction.md",
+    "Functions, Parameters, and Output.md",
+    "Filtering and Operators.md",
+    "Event Logs, Querying, and Interpreting Entries.md",
     "Networking.md",
     "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
     "Output and Formatting.md",
