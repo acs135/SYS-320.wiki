@@ -14,13 +14,13 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://github.com/acs135/SYS-320/blob/main/week3/Functions%20and%20Event%20Logs.ps1",
-                "title": "SYS-320/week3/Functions and Event Logs.ps1 at main · acs135/SYS-320 · GitHub",
+                "url": "https://github.com/acs135/SYS-320/wiki",
+                "title": "Home · acs135/SYS-320 Wiki · GitHub",
                 "mode": "webview"
               },
               "pinned": true,
               "icon": "globe-2",
-              "title": "SYS-320/week3/Functions and Event Logs.ps1 at main · acs135/SYS-320 · GitHub"
+              "title": "Home · acs135/SYS-320 Wiki · GitHub"
             }
           },
           {
@@ -29,7 +29,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Event Logs, Querying, and Interpreting Entries.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -44,7 +44,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Event Logs, Querying, and Interpreting Entries"
+              "title": "Home"
             }
           },
           {
@@ -119,8 +119,7 @@
               "title": "Files, Folders, and Path Handling"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -285,11 +284,9 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {
-                "file": "Event Logs, Querying, and Interpreting Entries.md"
-              },
+              "state": {},
               "icon": "lucide-info",
-              "title": "File properties for Event Logs, Querying, and Interpreting Entries"
+              "title": "File properties"
             }
           }
         ],
@@ -311,15 +308,15 @@
       "graph:Open graph view": false
     }
   },
-  "active": "31c643446a084711",
+  "active": "c8d0aa6775f4f219",
   "lastOpenFiles": [
-    "Output and Formatting.md",
+    "Home.md",
     "Event Logs, Querying, and Interpreting Entries.md",
-    "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
     "Functions, Parameters, and Output.md",
+    "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
+    "Output and Formatting.md",
     "Filtering and Operators.md",
     "Files, Folders, and Path Handling.md",
-    "Home.md",
     "Service Inventory and Export.md",
     "Objects and the Pipeline.md",
     "WMI vs CIM and Win32 Class Discovery.md",
