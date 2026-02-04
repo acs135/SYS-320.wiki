@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Script Structure PSScriptRoot and Dot-Sourcing.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Script Structure PSScriptRoot and Dot-Sourcing"
+              "title": "Home"
             }
           },
           {
@@ -103,7 +103,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:relative-paths",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -234,10 +234,10 @@
       "graph:Open graph view": false
     }
   },
-  "active": "0d22c7b6a8588498",
+  "active": "e1d863f093ef836f",
   "lastOpenFiles": [
-    "Functions, Parameters, and Output.md",
     "Script Structure PSScriptRoot and Dot-Sourcing.md",
+    "Functions, Parameters, and Output.md",
     "Service Inventory and Export.md",
     "Home.md",
     "Output and Formatting.md",

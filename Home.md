@@ -8,3 +8,4 @@
 [[Process Management]]  
 [[Service Inventory and Export]]  
 [[Functions, Parameters, and Output]]  
+[[Script Structure PSScriptRoot and Dot-Sourcing]]  
