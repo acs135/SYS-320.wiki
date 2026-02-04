@@ -23,6 +23,8 @@ This enables robust filtering, sorting, and transformation without fragile strin
 
 A cmdlet like `Get-NetIPAddress` returns objects such as:
 
+[[Networking]]
+
 - `IPAddress`
 - `PrefixLength`
 - `InterfaceAlias`
@@ -65,7 +67,7 @@ Projection preserves structure (useful for export and further processing). Prope
 ### Notes
 
 - `Where-Object` filters *by property* (`InterfaceAlias`). ([[Filtering and Operators]])
-- `.IPAddress` returns only the `IPAddress` values from the filtered object(s).
+- `.IPAddress` returns only the `IPAddress` values from the filtered object(s). ([[Networking]])
 ## Common operations that rely on objects
 
 ### Sorting
@@ -79,6 +81,8 @@ Get-Service | Sort-Object Name
 Get-Process | Group-Object ProcessName | Sort-Object Count -Descending
 ```
 ### Exporting structured data
+
+[[Output and Formatting#CSV export]]
 
 ```powershell
 Get-Service |

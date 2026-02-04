@@ -15,7 +15,7 @@ tags:
 ---
 ## Overview
 
-Week 2 scripts demonstrate recursive search and bulk renaming:
+[Week 2](https://github.com/acs135/SYS-320/tree/main/week2) scripts demonstrate recursive search and bulk renaming:
 
 - `Get-ChildItem -Recurse` to discover files in subdirectories
 - `Rename-Item` with a script block to compute a new name
@@ -41,6 +41,8 @@ Notes:
 $files | Rename-Item -NewName { $_.Name -replace "csv","log" }
 ```
 ### Risk: over-broad replacement
+
+[[Patterns, Pitfalls, and Refactors#Pitfall over-broad rename patterns]]
 
 The `-replace` operator is regex-based ([[Filtering and Operators#Regex matching]]) and replaces all matches. The pattern `"csv"` can:
 

@@ -15,13 +15,12 @@ tags:
 ---
 ## Overview
 
-Week 2 scripts demonstrate retrieving local network configuration using:
+[Week 2](https://github.com/acs135/SYS-320/tree/main/week2) scripts demonstrate retrieving local network configuration using:
 
 - `Get-NetIPAddress` (IPv4 addressing)
 - `Get-DnsClientServerAddress` (configured DNS servers)
 - `Get-CimInstance Win32_NetworkAdapterConfiguration` (DHCP server discovery)
 ## IPv4 address and prefix length
-
 ### Lab example
 
 [Powershell Basic Lab - 1](https://github.com/acs135/SYS-320/blob/main/week2/Powershell%20Basic%20Lab%20-%201.ps1)
@@ -74,6 +73,8 @@ Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled = True" |
   Select-Object DHCPServer
 ```
 ### “Single value” output (no table formatting)
+
+[[Objects and the Pipeline#Property access vs projection]]
 
 ```powershell
 (Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled = True").DHCPServer

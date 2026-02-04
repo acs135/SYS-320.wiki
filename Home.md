@@ -12,3 +12,4 @@
 [[Event Logs, Querying, and Interpreting Entries]]  
 [[LoginLogoff and StartupShutdown Extraction]]  
 [[SIDs and Account Translation]]  
+[[Patterns, Pitfalls, and Refactors]]  

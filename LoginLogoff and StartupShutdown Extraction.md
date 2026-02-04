@@ -16,7 +16,7 @@ tags:
 ---
 ## Overview
 
-Week 3 scripts implement three functions:
+[Week 3](https://github.com/acs135/SYS-320/tree/main/week3) scripts implement three functions:
 
 - `GetLoginouts` : logon/logoff activity
 - `GetStartups` : system startup events

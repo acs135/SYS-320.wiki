@@ -74,6 +74,8 @@ Rule of thumb:
 - Use `Write-Host` for purely cosmetic console messages.
 ## Property access for minimal output
 
+[[Objects and the Pipeline#Property access vs projection]]
+
 To emit a single property value without formatting:
 
 ```powershell
@@ -83,7 +85,7 @@ To emit a single property value without formatting:
 This often replaces `Select-Object ... | Format-Table` for “simple value” output.
 ## Display patterns for tables of objects
 
-When data is already structured (e.g., `[PSCustomObject]` tables from the Week 3 scripts), these display patterns are common:
+When data is already structured (e.g., `[PSCustomObject]` tables from the [Week 3](https://github.com/acs135/SYS-320/tree/main/week3) scripts), these display patterns are common:
 
 ```powershell
 $events | Sort-Object Time -Descending | Format-Table -AutoSize

@@ -15,7 +15,7 @@ tags:
 ---
 ## Overview
 
-Windows event logs often represent a user identity as a **SID** (Security Identifier). Week 3 scripts demonstrate:
+Windows event logs often represent a user identity as a **SID** (Security Identifier). [Week 3](https://github.com/acs135/SYS-320/tree/main/week3) scripts demonstrate:
 
 - extracting a SID from an event record
 - converting the SID into a friendly account name (e.g., `DOMAIN\User`)
@@ -55,7 +55,7 @@ SID translation can fail when:
 - domain connectivity is unavailable (for domain accounts)
 - permissions restrict the translation operation
 
-A defensive pattern can wrap translation in `try/catch`:
+A defensive pattern can wrap translation in `try/catch` ([[Patterns, Pitfalls, and Refactors#Try/Catch]]):
 
 ```powershell
 try {
@@ -65,7 +65,7 @@ try {
 }
 ```
 
-This preserves identity information even when friendly translation is not possible.
+This preserves identity information even when translation is not possible.
 ## When to store SID vs account name
 ### Store account name when:
 

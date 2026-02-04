@@ -15,7 +15,7 @@ tags:
 ---
 ## Overview
 
-Week 3 scripts demonstrate:
+[Week 3](https://github.com/acs135/SYS-320/tree/main/week3) scripts demonstrate:
 
 - authoring reusable functions
 - parameterizing behavior (`$days`)
@@ -76,6 +76,8 @@ This produces a single array as output, which can then be:
 - filtered ([[Filtering and Operators]])
 - exported ([[Output and Formatting]])
 ### Streaming output (alternative pattern)
+
+[[Patterns, Pitfalls, and Refactors#Refactor avoid array `+=` in large loops]]
 
 Instead of building an array, objects can be written as they are created:
 

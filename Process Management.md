@@ -15,7 +15,7 @@ tags:
 ---
 ## Overview
 
-Week 2 scripts demonstrate process discovery and control:
+[Week 2](https://github.com/acs135/SYS-320/tree/main/week2) scripts demonstrate process discovery and control:
 
 - querying processes by name pattern
 - filtering on process properties (e.g., `Path`)
@@ -46,9 +46,11 @@ Get-Process |
 
 Notes:
 
-- Some processes do not expose `Path` due to permissions or process type; the `$_ .Path -and ...` guard prevents null errors.
+- Some processes do not expose `Path` due to permissions or process type; the `$_ .Path -and ...` guard prevents null errors. ([[Patterns, Pitfalls, and Refactors#Pattern defensive property checks]])
 - `-notmatch` uses regex matching. ([[Filtering and Operators#Regex matching]])
 ### Improved pattern: wildcard ([[Filtering and Operators#Wildcard matching]]) (non-regex) exclusion
+
+[[Patterns, Pitfalls, and Refactors#Pitfall Wildcard vs regex confusion]]
 
 ```powershell
 Get-Process |
@@ -71,7 +73,7 @@ if ($chromeexists) {
 
 Key concepts:
 
-- `-ErrorAction SilentlyContinue` prevents an error when the process does not exist.
+- `-ErrorAction SilentlyContinue` prevents an error when the process does not exist. ([[Patterns, Pitfalls, and Refactors#`-ErrorAction`]])
 - Casting to `[bool]` converts “found process objects” into a simple True/False test.
 - `Start-Process` launches an executable with arguments.
 ### Improved pattern: operate on returned process objects

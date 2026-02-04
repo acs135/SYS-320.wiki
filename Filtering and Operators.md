@@ -34,6 +34,8 @@ Get-Service | Where-Object { $_.Status -eq "Stopped" }
 ```
 ### Wildcard matching
 
+[[Patterns, Pitfalls, and Refactors#Pitfall Wildcard vs regex confusion]]
+
 - `-like` / `-notlike` use wildcards (`*`, `?`)
 - `-ilike` is case-insensitive
 
@@ -43,6 +45,8 @@ Example:
 Where-Object { $_.InterfaceAlias -ilike "Ethernet*" }
 ```
 ### Regex matching
+
+[[Patterns, Pitfalls, and Refactors#Pitfall Wildcard vs regex confusion]]
 
 - `-match` / `-notmatch` use regular expressions
 - use for patterns more complex than wildcards
@@ -79,18 +83,6 @@ Where-Object { $_.Status -eq "Stopped" -or $_.Status -eq "Paused" }
 
 ```powershell
 Where-Object { -not $_.Path }
-```
-## Common pitfalls and corrected patterns
-
-### Wildcard vs regex confusion
-
-- `-like "*system32*"` matches via wildcard, not regex.
-- `-match "system32"` matches via regex.
-
-**Improved pattern when regex is not required:**
-
-```powershell
-Where-Object { $_.Path -and $_.Path -notlike "*\system32\*" }
 ```
 ### Comparing numbers stored as strings
 

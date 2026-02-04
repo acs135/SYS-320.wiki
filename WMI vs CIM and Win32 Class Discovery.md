@@ -15,7 +15,7 @@ tags:
 ---
 ## Overview
 
-Week 2 scripts demonstrate discovering system inventory classes and querying configuration using:
+[Week 2](https://github.com/acs135/SYS-320/tree/main/week2) scripts demonstrate discovering system inventory classes and querying configuration using:
 
 - `Get-WmiObject -List` (legacy WMI)
 - `Get-CimInstance` (modern CIM)

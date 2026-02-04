@@ -15,7 +15,7 @@ tags:
 ---
 ## Overview
 
-Week 2 scripts demonstrate service discovery and exporting results to CSV:
+[Week 2](https://github.com/acs135/SYS-320/tree/main/week2) scripts demonstrate service discovery and exporting results to CSV:
 
 - `Get-Service` for service status
 - `Where-Object` for filtering stopped services ([[Filtering and Operators]])
@@ -53,12 +53,4 @@ Notes:
 
 ```powershell
 ($stoppedService | Measure-Object).Count
-```
-### Export “critical” services only (example)
-
-```powershell
-Get-Service |
-  Where-Object { $_.Status -ne "Running" -and $_.StartType -eq "Automatic" } |
-  Select-Object Name, Status, StartType |
-  Export-Csv .\nonrunning-automatic-services.csv -NoTypeInformation
 ```

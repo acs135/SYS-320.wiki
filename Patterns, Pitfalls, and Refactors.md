@@ -11,6 +11,8 @@ tags:
   - consistency
   - rename-safety
   - portable-paths
+  - try-catch
+  - erroraction
 ---
 ## Overview
 
@@ -88,3 +90,40 @@ $_.Path -and $_.Path -notmatch ...
 ```
 
 This avoids null reference failures and is a general best practice when properties may be missing.
+## Pattern: error catching
+### Try/Catch
+
+The following SID translation can fail in multiple ways. ([[SIDs and Account Translation#Failure modes]])
+
+```powershell
+$user = $sid.Translate([System.Security.Principal.NTAccount]).Value
+```
+
+A defensive pattern can wrap translation in `try/catch`, preserving identity information even when translation is not possible:
+
+```powershell
+try {
+  $user = $sid.Translate([System.Security.Principal.NTAccount]).Value
+} catch {
+  $user = $sid.Value
+}
+```
+### `-ErrorAction`
+
+In the following snippet, if chrome does not exist it will output an error.
+
+```powershell
+$chromeexists = [bool](Get-Process -Name chrome -ErrorAction SilentlyContinue)
+```
+
+Because this is checking whether it exists or not, we want the code to continue without outputting an error. `-ErrorAction` will suppress this error.
+## Pitfall: wildcard vs regex confusion
+
+- `-like "*system32*"` matches via wildcard, not regex.
+- `-match "system32"` matches via regex.
+
+**Improved pattern when regex is not required:**
+
+```powershell
+Where-Object { $_.Path -and $_.Path -notlike "*\system32\*" }
+```

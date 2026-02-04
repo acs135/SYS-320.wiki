@@ -15,7 +15,7 @@ tags:
 ---
 ## Overview
 
-Week 2 scripts demonstrate filesystem automation patterns:
+[Week 2](https://github.com/acs135/SYS-320/tree/main/week2) scripts demonstrate filesystem automation patterns:
 
 - enumerating files in a directory
 - filtering by extension
@@ -36,6 +36,8 @@ for ($j=0; $j -lt $files.Count; $j++){
 }
 ```
 ### Improved pattern: filter early with `-Filter`
+
+[[Patterns, Pitfalls, and Refactors#Pattern filter early and explicitly]]
 
 ```powershell
 Get-ChildItem -Filter *.ps1 | Select-Object -ExpandProperty Name
@@ -81,6 +83,8 @@ Why it matters:
 
 - `Join-Path` avoids fragile string concatenation.
 - It correctly handles separators (e.g., `\`).
+
+[[Patterns, Pitfalls, and Refactors#Pattern use `Join-Path` and `$PSScriptRoot`]]
 ## Exporting file inventories
 
 A common pattern for exporting a directory inventory is:

@@ -15,7 +15,7 @@ tags:
 ---
 ## Overview
 
-Week 3 scripts demonstrate querying the Windows Event Log to extract:
+[Week 3](https://github.com/acs135/SYS-320/tree/main/week3) scripts demonstrate querying the Windows Event Log to extract:
 
 - logon/logoff events (Winlogon source)
 - startup/shutdown events (Event ID filtering) ([[Filtering and Operators]])
@@ -91,4 +91,4 @@ Event log cmdlets return rich event objects. Common properties:
 - `Id` / `EventID`
 - `Source`
 - `Message`
-- `ReplacementStrings` (where applicable)
+- `ReplacementStrings` (where applicable) ([[SIDs and Account Translation#SID extraction pattern (lab)]])

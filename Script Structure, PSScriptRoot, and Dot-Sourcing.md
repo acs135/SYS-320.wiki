@@ -15,7 +15,7 @@ tags:
 ---
 ## Overview
 
-Week 3 scripts demonstrate two key structural tools:
+[Week 3](https://github.com/acs135/SYS-320/tree/main/week3) scripts demonstrate two key structural tools:
 
 - `$PSScriptRoot` for stable “script-relative” paths
 - dot-sourcing (`.`) to import function definitions from another `.ps1` file
