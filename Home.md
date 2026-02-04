@@ -6,3 +6,4 @@
 [[Files, Folders, and Path Handling]]  
 [[Bulk Rename and Recursion]]  
 [[Process Management]]  
+[[Service Inventory and Export]]  
