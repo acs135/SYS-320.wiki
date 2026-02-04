@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "87f67b39d789a444",
+            "id": "e1d863f093ef836f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WMI vs CIM and Win32 Class Discovery.md",
+                "file": "Script Structure PSScriptRoot and Dot-Sourcing.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,16 +28,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "WMI vs CIM and Win32 Class Discovery"
+              "title": "Script Structure PSScriptRoot and Dot-Sourcing"
             }
           },
           {
-            "id": "d4ae17e90a607934",
+            "id": "ab1928e13653f988",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Service Inventory and Export.md",
+                "file": "Functions, Parameters, and Output.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,203 +52,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Service Inventory and Export"
-            }
-          },
-          {
-            "id": "4e7952ad30615797",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Home"
-            }
-          },
-          {
-            "id": "d406fbcd628a3113",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Files, Folders, and Path Handling.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Files, Folders, and Path Handling"
-            }
-          },
-          {
-            "id": "40f544252ae0e8a7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Service Inventory and Export.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Service Inventory and Export"
-            }
-          },
-          {
-            "id": "a15670d4aa8b099e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Networking.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Networking"
-            }
-          },
-          {
-            "id": "6b1fe1fc65ea5d12",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Process Management.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Process Management"
-            }
-          },
-          {
-            "id": "32da975f34184d84",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Output and Formatting.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Output and Formatting"
-            }
-          },
-          {
-            "id": "ee87b257fb4114f0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Bulk Rename and Recursion.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Bulk Rename and Recursion"
-            }
-          },
-          {
-            "id": "38db6e0484593530",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Process Management.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Process Management"
+              "title": "Functions, Parameters, and Output"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -296,7 +103,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#export-csv  ",
+                "query": "tag:relative-paths",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -427,12 +234,13 @@
       "graph:Open graph view": false
     }
   },
-  "active": "4e7952ad30615797",
+  "active": "0d22c7b6a8588498",
   "lastOpenFiles": [
     "Functions, Parameters, and Output.md",
+    "Script Structure PSScriptRoot and Dot-Sourcing.md",
     "Service Inventory and Export.md",
-    "Output and Formatting.md",
     "Home.md",
+    "Output and Formatting.md",
     "Filtering and Operators.md",
     "Objects and the Pipeline.md",
     "Files, Folders, and Path Handling.md",
