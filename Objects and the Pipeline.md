@@ -32,7 +32,7 @@ passes full objects into `Where-Object`, then projects selected properties with 
 (Get-NetIPAddress -AddressFamily IPv4).IPAddress
 ```
 
-- **Projection** returns objects with chosen properties ([[Output and Formatting#`Select-Object`]]):
+- **Projection** returns objects with chosen properties ('[[Output and Formatting#`Select-Object`]]'):
 
 ```powershell
 Get-NetIPAddress -AddressFamily IPv4 | Select-Object IPAddress

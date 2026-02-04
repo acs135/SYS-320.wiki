@@ -41,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Output and Formatting.md",
+                "file": "Objects and the Pipeline.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -56,7 +56,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Output and Formatting"
+              "title": "Objects and the Pipeline"
             }
           },
           {
@@ -157,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Output and Formatting.md",
+                "file": "Objects and the Pipeline.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -167,7 +167,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Output and Formatting"
+              "title": "Backlinks for Objects and the Pipeline"
             }
           },
           {
@@ -176,12 +176,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Output and Formatting.md",
+                "file": "Objects and the Pipeline.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Output and Formatting"
+              "title": "Outgoing links from Objects and the Pipeline"
             }
           },
           {
@@ -219,13 +219,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Output and Formatting.md",
+                "file": "Objects and the Pipeline.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Output and Formatting"
+              "title": "Outline of Objects and the Pipeline"
             }
           },
           {
@@ -259,9 +259,9 @@
   },
   "active": "e1cbaeea226042ea",
   "lastOpenFiles": [
+    "Output and Formatting.md",
     "Objects and the Pipeline.md",
     "Filtering and Operators.md",
-    "Output and Formatting.md",
     "Output.md",
     "Home.md",
     "01-Cmdlets-and-Pipeline.md",
