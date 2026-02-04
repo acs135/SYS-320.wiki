@@ -26,13 +26,13 @@ Get-NetIPAddress -AddressFamily IPv4 |
 passes full objects into `Where-Object`, then projects selected properties with `Select-Object`.
 ### Property access vs projection
 
-- **Property access** returns the property value(s):
+- **Property access** returns the property value(s) ([[Output and Formatting#Property access for minimal output]]):
 
 ```powershell
 (Get-NetIPAddress -AddressFamily IPv4).IPAddress
 ```
 
-- **Projection** returns objects with chosen properties:
+- **Projection** returns objects with chosen properties ([[Output and Formatting#`Select-Object`]]):
 
 ```powershell
 Get-NetIPAddress -AddressFamily IPv4 | Select-Object IPAddress
