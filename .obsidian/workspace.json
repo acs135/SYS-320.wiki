@@ -14,13 +14,13 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://github.com/acs135/SYS-320/wiki",
-                "title": "Home · acs135/SYS-320 Wiki · GitHub",
+                "url": "https://github.com/acs135/SYS-320/blob/main/week3/Functions%20and%20Event%20Logs.ps1",
+                "title": "SYS-320/week3/Functions and Event Logs.ps1 at main · acs135/SYS-320 · GitHub",
                 "mode": "webview"
               },
               "pinned": true,
               "icon": "globe-2",
-              "title": "Home · acs135/SYS-320 Wiki · GitHub"
+              "title": "SYS-320/week3/Functions and Event Logs.ps1 at main · acs135/SYS-320 · GitHub"
             }
           },
           {
@@ -29,7 +29,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LoginLogoff and StartupShutdown Extraction.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -44,7 +44,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "LoginLogoff and StartupShutdown Extraction"
+              "title": "Home"
+            }
+          },
+          {
+            "id": "ca22438a0ea11bb8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SIDs and Account Translation.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "SIDs and Account Translation"
             }
           },
           {
@@ -144,7 +168,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -310,10 +334,10 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "LoginLogoff and StartupShutdown Extraction.md"
+                "file": "SIDs and Account Translation.md"
               },
               "icon": "lucide-info",
-              "title": "File properties for LoginLogoff and StartupShutdown Extraction"
+              "title": "File properties for SIDs and Account Translation"
             }
           }
         ],
@@ -335,10 +359,12 @@
       "graph:Open graph view": false
     }
   },
-  "active": "66f0361b47b07ed0",
+  "active": "0c2951c33a15e951",
   "lastOpenFiles": [
     "Home.md",
     "LoginLogoff and StartupShutdown Extraction.md",
+    "SIDs and Account Translation.md",
+    "Objects and the Pipeline.md",
     "Event Logs, Querying, and Interpreting Entries.md",
     "Networking.md",
     "Functions, Parameters, and Output.md",
@@ -347,7 +373,6 @@
     "Filtering and Operators.md",
     "Files, Folders, and Path Handling.md",
     "Service Inventory and Export.md",
-    "Objects and the Pipeline.md",
     "WMI vs CIM and Win32 Class Discovery.md",
     "Process Management.md",
     "Bulk Rename and Recursion.md",

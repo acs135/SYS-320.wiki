@@ -44,7 +44,7 @@ if ($evt.InstanceId -eq 7002) { $event = "Logoff" }
 ```
 ### Identity extraction
 
-The lab reads a SID from `ReplacementStrings[1]`, then translates it to an account name.
+The lab reads a SID from `ReplacementStrings[1]`, then translates it to an account name. ([[SIDs and Account Translation]])
 ### Output record shape
 
 ```powershell
