@@ -72,4 +72,4 @@ Dot-sourcing is a common early-stage approach that matches lab-style scripting.
    - `GetLoginouts 15`
    - `GetStartups 25`
    - `GetShutdowns 25`
-4. Each function returns an array of `[PSCustomObject]` records.
+1. Each function returns an array of `[PSCustomObject]` records.
