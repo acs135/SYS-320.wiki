@@ -14,13 +14,13 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://github.com/acs135/SYS-320/blob/main/week3/Functions%20and%20Event%20Logs.ps1",
-                "title": "SYS-320/week3/Functions and Event Logs.ps1 at main · acs135/SYS-320 · GitHub",
+                "url": "https://github.com/acs135/SYS-320/wiki/SIDs-and-Account-Translation",
+                "title": "SIDs and Account Translation · acs135/SYS-320 Wiki · GitHub",
                 "mode": "webview"
               },
               "pinned": true,
               "icon": "globe-2",
-              "title": "SYS-320/week3/Functions and Event Logs.ps1 at main · acs135/SYS-320 · GitHub"
+              "title": "SIDs and Account Translation · acs135/SYS-320 Wiki · GitHub"
             }
           },
           {
@@ -77,7 +77,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Event Logs, Querying, and Interpreting Entries.md",
+                "file": "Objects and the Pipeline.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -92,7 +92,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Event Logs, Querying, and Interpreting Entries"
+              "title": "Objects and the Pipeline"
             }
           },
           {
@@ -166,9 +166,33 @@
               "icon": "lucide-file",
               "title": "Files, Folders, and Path Handling"
             }
+          },
+          {
+            "id": "84faa033712db9d6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Filtering and Operators.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Filtering and Operators"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -334,10 +358,10 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "SIDs and Account Translation.md"
+                "file": "Objects and the Pipeline.md"
               },
               "icon": "lucide-info",
-              "title": "File properties for SIDs and Account Translation"
+              "title": "File properties for Objects and the Pipeline"
             }
           }
         ],
@@ -359,18 +383,18 @@
       "graph:Open graph view": false
     }
   },
-  "active": "0c2951c33a15e951",
+  "active": "3b1cc04fe7e605ac",
   "lastOpenFiles": [
-    "Home.md",
     "LoginLogoff and StartupShutdown Extraction.md",
+    "Functions, Parameters, and Output.md",
+    "Home.md",
+    "Filtering and Operators.md",
+    "Event Logs, Querying, and Interpreting Entries.md",
     "SIDs and Account Translation.md",
     "Objects and the Pipeline.md",
-    "Event Logs, Querying, and Interpreting Entries.md",
     "Networking.md",
-    "Functions, Parameters, and Output.md",
     "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
     "Output and Formatting.md",
-    "Filtering and Operators.md",
     "Files, Folders, and Path Handling.md",
     "Service Inventory and Export.md",
     "WMI vs CIM and Win32 Class Discovery.md",
