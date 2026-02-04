@@ -24,12 +24,12 @@
             }
           },
           {
-            "id": "31c643446a084711",
+            "id": "66f0361b47b07ed0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "LoginLogoff and StartupShutdown Extraction.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -44,7 +44,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "LoginLogoff and StartupShutdown Extraction"
+            }
+          },
+          {
+            "id": "3b1cc04fe7e605ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Event Logs, Querying, and Interpreting Entries.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Event Logs, Querying, and Interpreting Entries"
             }
           },
           {
@@ -119,7 +143,8 @@
               "title": "Files, Folders, and Path Handling"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -167,7 +192,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#filtering  ",
+                "query": "tag:instanceid",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -284,9 +309,11 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {},
+              "state": {
+                "file": "LoginLogoff and StartupShutdown Extraction.md"
+              },
               "icon": "lucide-info",
-              "title": "File properties"
+              "title": "File properties for LoginLogoff and StartupShutdown Extraction"
             }
           }
         ],
@@ -308,10 +335,12 @@
       "graph:Open graph view": false
     }
   },
-  "active": "c8d0aa6775f4f219",
+  "active": "66f0361b47b07ed0",
   "lastOpenFiles": [
-    "Home.md",
     "Event Logs, Querying, and Interpreting Entries.md",
+    "LoginLogoff and StartupShutdown Extraction.md",
+    "Networking.md",
+    "Home.md",
     "Functions, Parameters, and Output.md",
     "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
     "Output and Formatting.md",
@@ -320,7 +349,6 @@
     "Service Inventory and Export.md",
     "Objects and the Pipeline.md",
     "WMI vs CIM and Win32 Class Discovery.md",
-    "Networking.md",
     "Process Management.md",
     "Bulk Rename and Recursion.md",
     "Untitled.canvas",
