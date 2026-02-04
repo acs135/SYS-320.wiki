@@ -91,7 +91,9 @@ $events | Format-List *
 ```
 ## Export patterns
 
-### CSV export ([[Service Inventory and Export#Recommended CSV export options]])
+### CSV export 
+
+([[Service Inventory and Export#Recommended CSV export options]])
 
 ```powershell
 $stopped |

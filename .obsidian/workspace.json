@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Service Inventory and Export.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "Service Inventory and Export"
+            }
+          },
+          {
+            "id": "4e7952ad30615797",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Functions, Parameters, and Output.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Functions, Parameters, and Output"
             }
           },
           {
@@ -85,7 +109,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Output and Formatting.md",
+                "file": "Service Inventory and Export.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -100,7 +124,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Output and Formatting"
+              "title": "Service Inventory and Export"
             }
           },
           {
@@ -224,7 +248,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -272,7 +296,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#export-csv  ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -403,10 +427,12 @@
       "graph:Open graph view": false
     }
   },
-  "active": "d4ae17e90a607934",
+  "active": "4e7952ad30615797",
   "lastOpenFiles": [
     "Service Inventory and Export.md",
     "Output and Formatting.md",
+    "Functions, Parameters, and Output.md",
+    "Home.md",
     "Filtering and Operators.md",
     "Objects and the Pipeline.md",
     "Files, Folders, and Path Handling.md",
@@ -414,7 +440,6 @@
     "Networking.md",
     "Process Management.md",
     "Bulk Rename and Recursion.md",
-    "Home.md",
     "Untitled.canvas",
     "Output.md",
     "01-Cmdlets-and-Pipeline.md",
