@@ -1,3 +1,19 @@
+---
+tags:
+  - networking
+  - ipv4
+  - nettcpip
+  - get-netipaddress
+  - prefixlength
+  - interfacealias
+  - dns
+  - get-dnsclientserveraddress
+  - dhcp
+  - dhcpserver
+  - adapter-configuration
+  - network-inventory
+---
+
 ## Overview
 
 Week 2 scripts demonstrate retrieving local network configuration using:

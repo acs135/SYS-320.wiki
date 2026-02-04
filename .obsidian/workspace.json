@@ -22,26 +22,12 @@
             }
           },
           {
-            "id": "d2e2fcb74093b6fb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Filtering and Operators.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Filtering and Operators"
-            }
-          },
-          {
             "id": "e1cbaeea226042ea",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Objects and the Pipeline.md",
+                "file": "Output and Formatting.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -56,7 +42,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Objects and the Pipeline"
+              "title": "Output and Formatting"
             }
           },
           {
@@ -65,12 +51,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Filtering and Operators.md",
+                "file": "Networking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Filtering and Operators"
+              "title": "Networking"
             }
           },
           {
@@ -98,7 +84,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -155,7 +141,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "e856836bc640090c",
@@ -271,12 +258,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0c2951c33a15e951",
+  "active": "e3a5cd8139010548",
   "lastOpenFiles": [
     "Output and Formatting.md",
-    "Networking.md",
     "Filtering and Operators.md",
     "Objects and the Pipeline.md",
+    "Networking.md",
     "Output.md",
     "Home.md",
     "01-Cmdlets-and-Pipeline.md",

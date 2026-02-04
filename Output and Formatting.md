@@ -1,3 +1,19 @@
+---
+tags:
+  - output-stream
+  - write-output
+  - write-host
+  - format-table
+  - format-list
+  - select-object
+  - expandproperty
+  - export-csv
+  - encoding-utf8
+  - no-type-information
+  - display-vs-data
+  - pipeline-ending
+---
+
 ## Overview
 
 PowerShell distinguishes between:

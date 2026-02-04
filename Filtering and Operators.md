@@ -1,3 +1,19 @@
+---
+tags:
+  - where-object
+  - filtering
+  - comparison-operators
+  - logical-operators
+  - eq-ne
+  - like-ilike
+  - match-notmatch
+  - regex
+  - wildcards
+  - null-guard
+  - for-loop
+  - lt-le-gt-ge
+---
+
 ## Overview
 
 Filtering is primarily performed with:
