@@ -49,7 +49,7 @@ Projection preserves structure (useful for export and further processing). Prope
 ```
 ### Notes
 
-- `Where-Object` filters *by property* (`InterfaceAlias`).
+- `Where-Object` filters *by property* (`InterfaceAlias`). ([[Filtering and Operators]])
 - `.IPAddress` returns only the `IPAddress` values from the filtered object(s).
 ## Common operations that rely on objects
 
