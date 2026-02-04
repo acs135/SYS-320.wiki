@@ -13,7 +13,6 @@ tags:
   - automation-basics
   - object-vs-text
 ---
-
 ## Overview
 
 PowerShell is an **object-oriented shell**. Cmdlets output .NET objects with properties and methods. The pipeline (`|`) passes **objects** between commands, not plain text.

@@ -127,8 +127,7 @@
               "title": "Process Management"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -207,7 +206,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Process Management.md",
+                "file": "WMI vs CIM and Win32 Class Discovery.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -217,7 +216,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Process Management"
+              "title": "Backlinks for WMI vs CIM and Win32 Class Discovery"
             }
           },
           {
@@ -226,12 +225,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Process Management.md",
+                "file": "WMI vs CIM and Win32 Class Discovery.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Process Management"
+              "title": "Outgoing links from WMI vs CIM and Win32 Class Discovery"
             }
           },
           {
@@ -269,13 +268,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Process Management.md",
+                "file": "WMI vs CIM and Win32 Class Discovery.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Process Management"
+              "title": "Outline of WMI vs CIM and Win32 Class Discovery"
             }
           },
           {
@@ -307,17 +306,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "38db6e0484593530",
+  "active": "87f67b39d789a444",
   "lastOpenFiles": [
-    "Bulk Rename and Recursion.md",
-    "Filtering and Operators.md",
     "Process Management.md",
-    "Files, Folders, and Path Handling.md",
     "Output and Formatting.md",
-    "WMI vs CIM and Win32 Class Discovery.md",
     "Objects and the Pipeline.md",
-    "Home.md",
     "Networking.md",
+    "Home.md",
+    "Filtering and Operators.md",
+    "Files, Folders, and Path Handling.md",
+    "Bulk Rename and Recursion.md",
+    "WMI vs CIM and Win32 Class Discovery.md",
     "Output.md",
     "01-Cmdlets-and-Pipeline.md",
     "00-README.md"

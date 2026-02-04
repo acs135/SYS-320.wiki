@@ -13,7 +13,6 @@ tags:
   - display-vs-data
   - pipeline-ending
 ---
-
 ## Overview
 
 PowerShell distinguishes between:
