@@ -4,30 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "6db2c2e5929b60ed",
+        "id": "62b541ae0ac43ed3",
         "type": "tabs",
         "children": [
           {
-            "id": "b1f12b5974f51033",
+            "id": "87f67b39d789a444",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Home"
-            }
-          },
-          {
-            "id": "e1cbaeea226042ea",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Output and Formatting.md",
+                "file": "WMI vs CIM and Win32 Class Discovery.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -42,49 +28,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Output and Formatting"
-            }
-          },
-          {
-            "id": "e3a5cd8139010548",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Networking.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Networking"
-            }
-          },
-          {
-            "id": "c5d56fdd634714b1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Networking.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Networking"
+              "title": "WMI vs CIM and Win32 Class Discovery"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -141,8 +88,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "e856836bc640090c",
@@ -158,7 +104,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Networking.md",
+                "file": "WMI vs CIM and Win32 Class Discovery.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -168,7 +114,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Networking"
+              "title": "Backlinks for WMI vs CIM and Win32 Class Discovery"
             }
           },
           {
@@ -177,12 +123,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Networking.md",
+                "file": "WMI vs CIM and Win32 Class Discovery.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Networking"
+              "title": "Outgoing links from WMI vs CIM and Win32 Class Discovery"
             }
           },
           {
@@ -220,13 +166,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Networking.md",
+                "file": "WMI vs CIM and Win32 Class Discovery.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Networking"
+              "title": "Outline of WMI vs CIM and Win32 Class Discovery"
             }
           },
           {
@@ -258,14 +204,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e3a5cd8139010548",
+  "active": "87f67b39d789a444",
   "lastOpenFiles": [
+    "WMI vs CIM and Win32 Class Discovery.md",
+    "Home.md",
+    "Networking.md",
+    "Objects and the Pipeline.md",
     "Output and Formatting.md",
     "Filtering and Operators.md",
-    "Objects and the Pipeline.md",
-    "Networking.md",
     "Output.md",
-    "Home.md",
     "01-Cmdlets-and-Pipeline.md",
     "00-README.md"
   ]

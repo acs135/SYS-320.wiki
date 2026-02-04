@@ -81,7 +81,7 @@ Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled = True" |
 ```
 ### Notes on filtering ([[Filtering and Operators]])
 
-- The `-Filter` parameter is evaluated by WMI/CIM, not by PowerShell.
+- The `-Filter` parameter is evaluated by WMI/CIM, not by PowerShell. ([[WMI vs CIM and Win32 Class Discovery]])
 - Use WQL syntax inside the filter string (e.g., `DHCPEnabled = True`).
 ## Troubleshooting notes
 
