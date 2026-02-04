@@ -42,7 +42,7 @@ $files | Rename-Item -NewName { $_.Name -replace "csv","log" }
 ```
 ### Risk: over-broad replacement
 
-The `-replace` operator is regex-based and replaces all matches. The pattern `"csv"` can:
+The `-replace` operator is regex-based ([[Filtering and Operators#Regex matching]]) and replaces all matches. The pattern `"csv"` can:
 
 - modify filenames that contain `csv` in the *basename*
 - modify non-extension occurrences
