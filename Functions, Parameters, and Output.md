@@ -92,5 +92,5 @@ $table = GetLoginouts 15
 ```
 ## Scope and visibility
 
-- Functions defined in a script file are not automatically available to other scripts unless imported or dot-sourced. ([[Script Structure PSScriptRoot and Dot-Sourcing#Dot-sourcing]])
+- Functions defined in a script file are not automatically available to other scripts unless imported or dot-sourced. ([[Script Structure, PSScriptRoot, and Dot-Sourcing]])
 - `main.ps1` dot-sources the functions file to load the function definitions into the current script scope.

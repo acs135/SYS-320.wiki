@@ -1,0 +1,10 @@
+.status-bar-item.plugin-sync {
+	display: none;
+
+}
+.status-bar-item.plugin-backlink.mod-clickable {
+	display: none;
+}
+.status-bar-item.plugin-properties.mod-clickable {
+	display: none;
+}
