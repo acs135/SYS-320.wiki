@@ -10,3 +10,4 @@
 [[Functions, Parameters, and Output]]  
 [[Script Structure, PSScriptRoot, and Dot-Sourcing]]  
 [[Event Logs, Querying, and Interpreting Entries]]  
+[[LoginLogoff and StartupShutdown Extraction]]  

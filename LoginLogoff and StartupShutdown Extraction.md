@@ -58,16 +58,16 @@ The lab reads a SID from `ReplacementStrings[1]`, then translates it to an accou
 ## Startup: `GetStartups`
 ### Lab query
 
+[Functions and Event Logs](https://github.com/acs135/SYS-320/blob/main/week3/Functions%20and%20Event%20Logs.ps1)
+
 ```powershell
 Get-EventLog System -After (Get-Date).AddDays(-$days) |
   Where-Object { $_.EventID -eq 6005 }
 ```
-
 ### Mapping
 
 - `6005` is labeled as `Startup`
 - user is set to `"System"` in the lab output
-
 ### Note on stored Id
 
 The script filters by `EventID` but stores `InstanceId` in the output column labeled `Id`. If the intent is to store `EventID`, the output can be adjusted:
@@ -75,21 +75,19 @@ The script filters by `EventID` but stores `InstanceId` in the output column lab
 ```powershell
 Id = $evt.EventID
 ```
-
 ## Shutdown: `GetShutdowns`
-
 ### Lab query
+
+[Functions and Event Logs](https://github.com/acs135/SYS-320/blob/main/week3/Functions%20and%20Event%20Logs.ps1)
 
 ```powershell
 Get-EventLog System -After (Get-Date).AddDays(-$days) |
   Where-Object { $_.EventID -eq 6006 }
 ```
-
 ### Mapping
 
 - `6006` is labeled as `Shutdown`
 - user is set to `"System"`
-
 ## Consuming the output (main script)
 
 `main.ps1` calls each function and prints the resulting tables:

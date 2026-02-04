@@ -337,10 +337,10 @@
   },
   "active": "66f0361b47b07ed0",
   "lastOpenFiles": [
-    "Event Logs, Querying, and Interpreting Entries.md",
-    "LoginLogoff and StartupShutdown Extraction.md",
-    "Networking.md",
     "Home.md",
+    "LoginLogoff and StartupShutdown Extraction.md",
+    "Event Logs, Querying, and Interpreting Entries.md",
+    "Networking.md",
     "Functions, Parameters, and Output.md",
     "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
     "Output and Formatting.md",
