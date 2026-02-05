@@ -1,15 +1,22 @@
-[[Objects and the Pipeline]]  
-[[Filtering and Operators]]  
-[[Output and Formatting]]  
-[[Networking]]  
-[[WMI vs CIM and Win32 Class Discovery]]  
-[[Files, Folders, and Path Handling]]  
-[[Bulk Rename and Recursion]]  
-[[Process Management]]  
-[[Service Inventory and Export]]  
-[[Functions, Parameters, and Output]]  
-[[Script Structure, PSScriptRoot, and Dot-Sourcing]]  
-[[Event Logs, Querying, and Interpreting Entries]]  
-[[LoginLogoff and StartupShutdown Extraction]]  
-[[SIDs and Account Translation]]  
-[[Patterns, Pitfalls, and Refactors]]  
+### PowerSell Fundamentals
+- [[Objects and the Pipeline]]  
+- [[Filtering and Operators]]  
+- [[Output and Formatting]]  
+### System / Networking cmdlets
+- [[Networking]]  
+- [[WMI vs CIM and Win32 Class Discovery]]  
+### Filesystem Automation
+- [[Files, Folders, and Path Handling]]  
+- [[Bulk Rename and Recursion]]  
+### Process & Service Management
+- [[Process Management]]  
+- [[Service Inventory and Export]]  
+### Functions & Script Structure
+- [[Functions, Parameters, and Output]]  
+- [[Script Structure, PSScriptRoot, and Dot-Sourcing]]  
+### Event Logs & Identity Translation
+- [[Event Logs, Querying, and Interpreting Entries]]  
+- [[LoginLogoff and StartupShutdown Extraction]]  
+- [[SIDs and Account Translation]]  
+### Quality Patterns
+- [[Patterns, Pitfalls, and Refactors]]  

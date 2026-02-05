@@ -14,17 +14,41 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://github.com/acs135/SYS-320/wiki/SIDs-and-Account-Translation",
-                "title": "SIDs and Account Translation · acs135/SYS-320 Wiki · GitHub",
+                "url": "https://github.com/acs135/SYS-320/wiki",
+                "title": "Home · acs135/SYS-320 Wiki · GitHub",
                 "mode": "webview"
               },
               "pinned": true,
               "icon": "globe-2",
-              "title": "SIDs and Account Translation · acs135/SYS-320 Wiki · GitHub"
+              "title": "Home · acs135/SYS-320 Wiki · GitHub"
             }
           },
           {
-            "id": "66f0361b47b07ed0",
+            "id": "e1d863f093ef836f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Patterns, Pitfalls, and Refactors.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Patterns, Pitfalls, and Refactors"
+            }
+          },
+          {
+            "id": "d284b5b47068ef65",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -46,153 +70,29 @@
               "icon": "lucide-file",
               "title": "Home"
             }
-          },
-          {
-            "id": "ca22438a0ea11bb8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "SIDs and Account Translation.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "SIDs and Account Translation"
-            }
-          },
-          {
-            "id": "3b1cc04fe7e605ac",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Objects and the Pipeline.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Objects and the Pipeline"
-            }
-          },
-          {
-            "id": "e1d863f093ef836f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Script Structure, PSScriptRoot, and Dot-Sourcing"
-            }
-          },
-          {
-            "id": "ab1928e13653f988",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Functions, Parameters, and Output.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Functions, Parameters, and Output"
-            }
-          },
-          {
-            "id": "99ade71fe71063d2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Files, Folders, and Path Handling.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Files, Folders, and Path Handling"
-            }
-          },
-          {
-            "id": "84faa033712db9d6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Filtering and Operators.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Filtering and Operators"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
+      },
+      {
+        "id": "025b1eb7a3fb90e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d130a8d8f9952361",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://chatgpt.com/c/6982acd6-9380-838d-8b8c-0316b6a38834",
+                "title": "SYS-320 Tech Journal",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "SYS-320 Tech Journal"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -366,6 +266,22 @@
           }
         ],
         "currentTab": 5
+      },
+      {
+        "id": "09bd310d523aa873",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b1cc04fe7e605ac",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
@@ -383,20 +299,20 @@
       "graph:Open graph view": false
     }
   },
-  "active": "3b1cc04fe7e605ac",
+  "active": "d284b5b47068ef65",
   "lastOpenFiles": [
-    "Patterns, Pitfalls, and Refactors.md",
-    "LoginLogoff and StartupShutdown Extraction.md",
-    "Functions, Parameters, and Output.md",
     "Home.md",
-    "Filtering and Operators.md",
-    "Event Logs, Querying, and Interpreting Entries.md",
+    "Patterns, Pitfalls, and Refactors.md",
     "SIDs and Account Translation.md",
-    "Objects and the Pipeline.md",
-    "Networking.md",
-    "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
-    "Output and Formatting.md",
+    "Functions, Parameters, and Output.md",
     "Files, Folders, and Path Handling.md",
+    "Filtering and Operators.md",
+    "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
+    "Objects and the Pipeline.md",
+    "LoginLogoff and StartupShutdown Extraction.md",
+    "Event Logs, Querying, and Interpreting Entries.md",
+    "Networking.md",
+    "Output and Formatting.md",
     "Service Inventory and Export.md",
     "WMI vs CIM and Win32 Class Discovery.md",
     "Process Management.md",
