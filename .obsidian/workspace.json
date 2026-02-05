@@ -14,13 +14,85 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://github.com/acs135/SYS-320/wiki",
-                "title": "Home · acs135/SYS-320 Wiki · GitHub",
+                "url": "https://github.com/acs135/SYS-320/blob/main/week4/main.ps1",
+                "title": "SYS-320/week4/main.ps1 at main · acs135/SYS-320 · GitHub",
                 "mode": "webview"
               },
               "pinned": true,
               "icon": "globe-2",
-              "title": "Home · acs135/SYS-320 Wiki · GitHub"
+              "title": "SYS-320/week4/main.ps1 at main · acs135/SYS-320 · GitHub"
+            }
+          },
+          {
+            "id": "c5648f074dddad33",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Log Analysis with Grouping and Counting.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Log Analysis with Grouping and Counting"
+            }
+          },
+          {
+            "id": "e1b6c91c8613a00c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Searching Text with `Select-String`.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Searching Text with `Select-String`"
+            }
+          },
+          {
+            "id": "8269940848377b4e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Parsing Apache Access Logs into Objects.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Parsing Apache Access Logs into Objects"
             }
           },
           {
@@ -70,14 +142,31 @@
               "icon": "lucide-file",
               "title": "Home"
             }
-          }
-        ],
-        "currentTab": 2
-      },
-      {
-        "id": "025b1eb7a3fb90e3",
-        "type": "tabs",
-        "children": [
+          },
+          {
+            "id": "0ff18adc9864ba1d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Text Processing with `Get-Content`.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Text Processing with `Get-Content`"
+            }
+          },
           {
             "id": "d130a8d8f9952361",
             "type": "leaf",
@@ -91,8 +180,33 @@
               "icon": "globe-2",
               "title": "SYS-320 Tech Journal"
             }
+          },
+          {
+            "id": "7c2ab76b087b2a3f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Patterns, Pitfalls, and Refactors.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Patterns, Pitfalls, and Refactors"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -140,7 +254,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:instanceid",
+                "query": "tag:#counting  ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -299,24 +413,28 @@
       "graph:Open graph view": false
     }
   },
-  "active": "d284b5b47068ef65",
+  "active": "3b1cc04fe7e605ac",
   "lastOpenFiles": [
-    "Home.md",
+    "Log Analysis with Grouping and Counting.md",
+    "Searching Text with `Select-String`.md",
     "Patterns, Pitfalls, and Refactors.md",
+    "Bulk Rename and Recursion.md",
+    "Parsing Apache Access Logs into Objects.md",
+    "Output and Formatting.md",
+    "Filtering and Operators.md",
+    "Home.md",
+    "Text Processing with `Get-Content`.md",
     "SIDs and Account Translation.md",
     "Functions, Parameters, and Output.md",
     "Files, Folders, and Path Handling.md",
-    "Filtering and Operators.md",
     "Script Structure, PSScriptRoot, and Dot-Sourcing.md",
     "Objects and the Pipeline.md",
     "LoginLogoff and StartupShutdown Extraction.md",
     "Event Logs, Querying, and Interpreting Entries.md",
     "Networking.md",
-    "Output and Formatting.md",
     "Service Inventory and Export.md",
     "WMI vs CIM and Win32 Class Discovery.md",
     "Process Management.md",
-    "Bulk Rename and Recursion.md",
     "Untitled.canvas",
     "Output.md",
     "01-Cmdlets-and-Pipeline.md",
