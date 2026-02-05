@@ -18,5 +18,10 @@
 - [[Event Logs, Querying, and Interpreting Entries]]  
 - [[LoginLogoff and StartupShutdown Extraction]]  
 - [[SIDs and Account Translation]]  
+### Text Processing & Log Analysis
+- [[Text Processing with `Get-Content`]]
+- [[Searching Text with `Select-String`]]
+- [[Parsing Apache Access Logs into Objects]]
+- [[Log Analysis with Grouping and Counting]]
 ### Quality Patterns
 - [[Patterns, Pitfalls, and Refactors]]  

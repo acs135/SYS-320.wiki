@@ -34,9 +34,9 @@ C:\xampp\apache\logs\access.log
 The lab parser:
 
 1. reads each log line
-2. splits the line on spaces
+2. splits the line on spaces ([[Filtering and Operators#`-split` Operator]])
 3. extracts fixed-position fields
-4. rebuilds multi-token fields (User-Agent)
+4. rebuilds multi-token fields (User-Agent) ([[Filtering and Operators#Array Ranges (slice)]])
 
 Lab implementation pattern:
 
@@ -84,10 +84,10 @@ After `-split " "`, the script maps fields by index:
 - `[8]`  → status code (response)
 - `[9]`  → response size
 - `[10]` → referer token
-- `[11..end]` → user-agent tokens combined and trimmed
+- `[11..end]` → user-agent tokens combined and trimmed ([[Filtering and Operators#Array Ranges (slice)]])
 ## Analysis examples (main script)
 
-Week 4 filters parsed logs by page and referer:
+[Week 4](https://github.com/acs135/SYS-320/tree/main/week4) filters parsed logs by page and referer:
 
 [main](https://github.com/acs135/SYS-320/blob/main/week4/main.ps1)
 
@@ -97,6 +97,8 @@ GetApacheLogs |
   Format-Table
 ```
 ## Known limitations of space-splitting
+
+[[Filtering and Operators#`-split` Operator]]
 
 Splitting on a single space assumes a stable field layout. Practical issues include:
 

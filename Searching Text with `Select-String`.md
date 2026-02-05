@@ -12,6 +12,8 @@ tags:
 ---
 ## Overview
 
+[[Output and Formatting#Text Search Output (`Select-String`)]]
+
 [Week 4 ](https://github.com/acs135/SYS-320/tree/main/week4) uses `Select-String` to search Apache log files for:
 
 - specific status codes (e.g., 404, 400)

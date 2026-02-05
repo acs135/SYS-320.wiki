@@ -108,3 +108,46 @@ $stopped |
 $names = Get-ChildItem -Filter *.ps1 | Select-Object -ExpandProperty Name
 $names | Set-Content .\out.txt
 ```
+
+## Text Search Output (`Select-String`)
+
+[[Searching Text with `Select-String`]]
+
+[Week 4](https://github.com/acs135/SYS-320/tree/main/week4) uses `Select-String` to search log files. `Select-String` outputs **MatchInfo** objects, not plain strings. Common properties:
+
+- `Line`
+- `LineNumber`
+- `Path`
+- `Pattern`
+- `Matches` (regex match details [[Filtering and Operators#Regex matching]])
+
+### Display match line numbers and text
+
+Lab pattern:
+
+[Windows Apache Logs](https://github.com/acs135/SYS-320/blob/main/week4/Windows%20Apache%20Logs.ps1)
+
+```powershell
+Get-Content C:\xampp\apache\logs\*.log | Select-String "error" | Format-Table LineNumber, Line
+```
+
+Caution: `Format-Table` is display only; export scenarios should project properties before exporting.
+
+```powershell
+Get-Content C:\xampp\apache\logs\*.log |
+  Select-String "error" |
+  Select-Object Path, LineNumber, Line
+```
+
+## Summaries vs Full Output (`Group-Object -NoElement`)
+
+[Week 4](https://github.com/acs135/SYS-320/tree/main/week4) uses `Group-Object -NoElement` to produce counts without listing every grouped item.
+
+```powershell
+$ips | Group-Object -NoElement
+```
+
+This returns objects with:
+
+- `Name`   (group key)
+- `Count` (number of occurrences)

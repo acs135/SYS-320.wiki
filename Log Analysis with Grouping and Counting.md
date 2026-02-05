@@ -23,7 +23,7 @@ This file documents object-based and text-based approaches.
 [Week 4 ](https://github.com/acs135/SYS-320/tree/main/week4) approach:
 
 1. search for 404 lines using `Select-String` ([[Searching Text with `Select-String`]])
-2. split each matched line on whitespace
+2. split each matched line on whitespace ([[Filtering and Operators#`-split` Operator]])
 3. take the first token as the IP address
 4. group and count ([[Objects and the Pipeline#Grouping]])
 
@@ -91,7 +91,7 @@ GetApacheLogs |
 
 For reporting:
 
-- use `Select-Object Name, Count` to keep summaries compact
+- use `Select-Object Name, Count` to keep summaries compact ([[Objects and the Pipeline#Property access vs projection]])
 - export summary objects to CSV:
 
 [[Output and Formatting#CSV export]]
