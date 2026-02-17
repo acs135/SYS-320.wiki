@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Output and Formatting.md",
+                "file": "Filtering and Operators.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,47 +28,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Output and Formatting"
+              "title": "Filtering and Operators"
             }
           }
         ]
-      },
-      {
-        "id": "62b541ae0ac43ed3",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "c8d0aa6775f4f219",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://github.com/acs135/SYS-320/blob/main/week4/Windows%20Apache%20Logs.ps1",
-                "title": "SYS-320/week4/Windows Apache Logs.ps1 at main · acs135/SYS-320 · GitHub",
-                "mode": "webview"
-              },
-              "pinned": true,
-              "icon": "globe-2",
-              "title": "SYS-320/week4/Windows Apache Logs.ps1 at main · acs135/SYS-320 · GitHub"
-            }
-          },
-          {
-            "id": "d130a8d8f9952361",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://chatgpt.com/c/6982acd6-9380-838d-8b8c-0316b6a38834",
-                "title": "SYS-320 Tech Journal",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "SYS-320 Tech Journal"
-            }
-          }
-        ],
-        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -209,13 +172,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Output and Formatting.md",
+                "file": "Filtering and Operators.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Output and Formatting"
+              "title": "Outline of Filtering and Operators"
             }
           },
           {
@@ -293,11 +256,11 @@
   },
   "active": "cbf04bdd59dcc2af",
   "lastOpenFiles": [
+    "Home.md",
+    "Output and Formatting.md",
     "Bulk Rename and Recursion.md",
     "Log Analysis with Grouping and Counting.md",
-    "Output and Formatting.md",
     "Searching Text with `Select-String`.md",
-    "Home.md",
     "Filtering and Operators.md",
     "Text Processing with `Get-Content`.md",
     "Parsing Apache Access Logs into Objects.md",
